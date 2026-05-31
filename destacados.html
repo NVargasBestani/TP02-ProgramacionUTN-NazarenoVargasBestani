@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="destacados.js" />
+    <title>Destacados - Foro Web LR</title>
+  </head>
+  <body>
+    <header>
+      <h1>Destacados de la semana</h1>
+      <h2>Hacé clic en las tarjetas que más te interesen!</h2>
+      <br />
+    </header>
+
+    <main>
+      <p id="contador">Tarjetas seleccionadas: 0</p>
+
+      <div class="tarjetas-container">
+        <div class="tarjeta" onclick="seleccionar(this)">
+          <h3>🎬 Scary movie 6</h3>
+          <p>
+            Una de las mejores sagas de comedia esta por llegar a los cines con
+            su nuevo estreno
+          </p>
+        </div>
+
+        <div class="tarjeta" onclick="seleccionar(this)">
+          <h3>🎮 GTA VI</h3>
+          <p>
+            El juego de mundo abierto más jugado de todos los tiempos, esta por
+            llegar con su nuevo lanzamiento.
+          </p>
+        </div>
+
+        <div class="tarjeta" onclick="seleccionar(this)">
+          <h3>🎵 Los del fuego</h3>
+          <p>Banda iconica de Argentina.</p>
+        </div>
+
+        <div class="tarjeta" onclick="seleccionar(this)">
+          <h3>Asado</h3>
+          <p>La comida favorita de los argentinos</p>
+        </div>
+      </div>
+    </main>
+
+    <br /><br /><br /><br />
+
+    <footer>Derechos reservados</footer>
+  </body>
+</html>

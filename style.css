@@ -1,0 +1,47 @@
+@import url("https://fonts.googleapis.com/css2?family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap");
+
+body {
+  background-color: #1e1e2e;
+  font-family: "Ubuntu", sans-serif;
+}
+
+h1 {
+  background-color: #fdf9d37c;
+  color: #f3edb7d7;
+  border-radius: 3px;
+  padding: 5px;
+  text-align: center;
+}
+
+h2 {
+  background-color: #fdf9d37c;
+  color: #f3edb7d7;
+  border-radius: 3px;
+  padding: 5px;
+  text-align: center;
+}
+
+h3 {
+  background-color: #fdf9d37c;
+  color: #f3edb7d7;
+  border-radius: 3px;
+  padding: 5px;
+  text-align: center;
+}
+
+#secciones {
+  text-align: center;
+}
+
+#parrafo-principal {
+  background-color: #fdf9d37c;
+  color: #f3edb7d7;
+  border-radius: 3px;
+  padding: 5px;
+  text-align: center;
+}
+
+#ultimas-noticias {
+  color: #f3edb7d7;
+  font-size: 20px;
+}

@@ -3,6 +3,7 @@
 body {
   background-color: #1e1e2e;
   font-family: "Ubuntu", sans-serif;
+  color: #f3edb7d7;
 }
 
 h1 {
@@ -77,4 +78,54 @@ footer {
   color: #f3edb7d7;
   padding: 10px;
   margin-top: 40px;
+}
+
+#boton {
+  color: rgb(0, 0, 0);
+  font-size: 16px;
+}
+
+#boton:hover {
+  background-color: #f3edb7;
+}
+
+.colacion {
+  color: #1e1e2e;
+  background-color: #f3edb7;
+  border-radius: 10px;
+  margin: 5px;
+  padding: 10px;
+  border: 3px solid #f7b05298;
+  font-size: 20px;
+  text-align: center;
+}
+
+#img1 {
+  border: 3px solid #f7b05298;
+  border-radius: 15px;
+  width: 500px;
+  display: block;
+  object-fit: cover;
+  margin: 0 auto;
+}
+
+#img2 {
+  border: 3px solid #f7b05298;
+  border-radius: 15px;
+  width: 500px;
+  display: block;
+  object-fit: cover;
+  margin: 0 auto;
+}
+
+#p-img1,
+#p-img2 {
+  color: #1e1e2e;
+  background-color: #f3edb7;
+  border-radius: 10px;
+  margin: 5px;
+  padding: 10px;
+  border: 3px solid #f7b05298;
+  font-size: 20px;
+  text-align: center;
 }

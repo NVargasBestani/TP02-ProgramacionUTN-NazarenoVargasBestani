@@ -129,3 +129,21 @@ footer {
   font-size: 20px;
   text-align: center;
 }
+
+#contenedor {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.tarjeta {
+  color: #1e1e2e;
+  width: 220px;
+  padding: 15px;
+  border: 2px solid #d4b24c;
+  border-radius: 10px;
+  background-color: #f5e8b0;
+  margin: 10px;
+  box-sizing: border-box;
+}
